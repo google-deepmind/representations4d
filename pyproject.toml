@@ -7,11 +7,16 @@ dependencies = [
   "flax",
   "jax",
   "kauldron",
+  "mediapy",
   "numpy",
+  "pillow",
   "typeguard",
 ]
 
 [project.optional-dependencies]
+forecasting = [
+  "hackable_diffusion @ git+https://github.com/google/hackable_diffusion.git@d8b5ca4aad99510116c0f8c6e7dbdd48cce5f5e6",
+]
 genception = [
   "ml_dtypes",
   "torch",

@@ -24,6 +24,10 @@ Welcome to the official Google DeepMind repository for 4D Representations.
 
 ![genception architecture](./assets/genception.png)
 
+* [Frozen Forecasting: A Unified Evaluation](https://arxiv.org/abs/2507.13942) proposes a unified evaluation framework for video models that evaluates forecasting capabilities on a wide range of downstream tasks, including action recognition, tracking, and dense geometric tasks.
+
+![forecasting](./assets/forecasting.png)
+
 ## Installation
 
 ```bash
@@ -55,6 +59,9 @@ Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.
 * [![Open In
 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/representations4d/blob/main/colabs/genception_inference_demo.ipynb) Multi-task video perception with GenCeption (depth, segmentation, normals, keypoints)
 
+* [![Open In
+Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/representations4d/blob/main/colabs/scaling4d_forecast_demo.ipynb) Demonstration of the Frozen Forecasting evaluation framework.
+
 ## Checkpoints
 
 We release the following checkpoints
@@ -77,6 +84,7 @@ We release the following checkpoints
 | GenCeption | Transformer (WAN 14B) | 14B | 26.7GB | [link](https://storage.googleapis.com/representations4d/checkpoints/genception/genception_14b_transformer.npz) |
 | GenCeption | Transformer (WAN 1.3B) | 1.3B | 2.7GB | [link](https://storage.googleapis.com/representations4d/checkpoints/genception/genception_1.3b_transformer.npz) |
 | GenCeption | VAE | 100M | 484MB | [link](https://storage.googleapis.com/representations4d/checkpoints/genception/vae/diffusion_pytorch_model.safetensors) |
+| Forecasting | VideoMAE V1 (ViT-H/16) | 767M | 3.0GB | [link](https://storage.googleapis.com/representations4d/checkpoints/scannet_forecast_aligned.npz) |
 
 ## Citing this work
 
@@ -128,6 +136,15 @@ We release the following checkpoints
                Andriluka, Misha and Bazavan, Eduard Gabriel and Zanfir, Andrei and Sminchisescu, Cristian},
   booktitle = {European Conference on Computer Vision (ECCV)},
   year      = {2026}
+}
+```
+
+```
+@article{walker2025frozen,
+  title={Frozen Forecasting: A Unified Evaluation},
+  author={Jacob C Walker and Pedro Vélez and Luisa Polania Cabrera and Guangyao Zhou and Sayna Ebrahimi and Rishabh Kabra and Carl Doersch and Maks Ovsjanikov and João Carreira and Shiry Ginosar},
+  journal={arXiv preprint arXiv:2507.13942},
+  year={2025}
 }
 ```
 
